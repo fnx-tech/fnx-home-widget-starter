@@ -1,0 +1,22 @@
+{
+  "id": "my-first-widget",
+  "name": {
+    "en": "My first widget",
+    "ar": "بطاقتي الأولى"
+  },
+  "author": "Your Name",
+  "sizes": [
+    {
+      "w": 2,
+      "h": 2
+    },
+    {
+      "w": 4,
+      "h": 2
+    }
+  ],
+  "outside": [],
+  "storage": "none",
+  "version": "1.0.0",
+  "entry": "dist/widget.js"
+}
